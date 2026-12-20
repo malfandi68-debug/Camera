@@ -1,0 +1,8 @@
+{
+  "appId": "com.custom.timestampcamera",
+  "appName": "Timestamp Manual",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
